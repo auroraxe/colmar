@@ -1,3 +1,6 @@
+* {
+    font-family: Roboto;
+}
 .header-container {
   display: flex;
   align-items: center;
@@ -143,19 +146,15 @@ nav a {
   display: flex;
   align-items: center;
 }
-.side-item.side-item:not(.campus) {
-    background-color: lightgray
-}
-
 .side-item-img {
   width: 35%;
   height: auto;
   margin: 0 0 16px 16px;
 }
-.side-item:not(.guest) {
-    padding: 16px 0 16px 16px;
-    border-bottom: 1px solid #d8d8d8;
-}
+.side-item.guest {
+    display: flex;
+  align-items: center;
+  background-color: lightgray;
 }
 .side-item-text {
   width: 65%;
@@ -185,4 +184,80 @@ nav a {
   font-family: Roboto;
   color: cornflowerblue;
   text-decoration: none;
+}
+.courses {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: lightgray;
+    gap: 32px;
+}
+.course {
+  flex: 0 0 30%;
+  background-color: white;
+}
+}
+.course-img {
+    width: 100%;
+  height: auto;
+  display: block;
+}
+.course-description {
+    padding: 16px;
+    text-align: left;
+}
+h2 {
+    text-align: center;
+    font-family: Roboto;
+}
+.thesis {
+    display: flex;
+    padding: 32px 24px;
+    justify-content: center;;
+}
+.thesis h2 {
+    position: static;
+}
+.thesis-left {
+    width: 60%;
+}
+.thesis-left video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.thesis h2 {
+    color: darkslategray;
+    text-align: center;
+}
+.fisma img {
+    width: 35%;
+    height: auto;
+    display: block;
+    margin-right: auto:auto;
+}
+.thesis-right {
+    display: flex;
+    align-items: center;
+    width: 40%;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 24px;
+}
+.fisma,
+.now-and-then {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 16px;
+}
+.fisma {
+    background-color: lightgray;
+}
+.fisma-text,
+.now-and-then-text {
+  display: flex;
+  flex-direction: column;
 }
