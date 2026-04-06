@@ -1,0 +1,154 @@
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo img {
+    display: flex;
+    align-items: center;
+    margin-left: 24px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+.brand {
+    display: flex;
+    margin-left: 8px
+}
+#colmar,
+#academy{
+    font-size: 32px;
+    font-family: Verdana;
+    font-weight: 300;
+    color: black;
+}
+#colmar {
+    font-weight: 300;
+}
+#academy {
+    color: gray;
+    font-weight: lighter;
+}
+nav {
+    margin-left: auto;
+    margin-right: 24px;
+}
+nav ul {
+    display: flex;
+    align-items: space-between;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    list-style-type: none;
+    position: right;
+    margin-right: 24px;
+    gap: 16px;
+}
+nav a {
+    text-decoration: none;
+    color: gray;
+    font-family: Roboto;
+}
+.banner {
+    display: flex;
+    padding: 32px 24px;
+    background-color: lightgray;
+}
+.banner-img {
+    margin-left: 24px;
+    width: 60%;
+    margin: 32px;
+    height: auto;
+}
+.banner-text {
+  width: 40%;
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   
+}
+.banner h1 {
+    margin-left: 24px;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 50px;
+    font-family: Roboto;
+    color: darkslategray
+}
+.banner p {
+    font-size: 18px;
+    flex-direction: column;
+    color: gray;
+    font-family: Roboto;
+}
+.cta-button {
+  display: inline-block;
+  flex-direction: column;
+  background-color: #4a4a4a; /* dark gray */
+  color: white;
+  text-decoration: none;
+  padding: 8px 0;        /* 👈 matches your screenshot (8px top/bottom) */
+  width: 200px;       
+  height: 24px;   /* adjust to match design */
+  text-align: center;
+  margin-top: 24px;      /* space above button */
+  margin-left: 24px;
+  margin-right: auto;
+  font-family: Roboto;
+}
+.feature {
+    display: flex;
+    padding: 32px 24px;
+  justify-content: center;   
+}
+.feature-main-img {
+    margin-left: 24px;
+    width: 60%;
+    margin: 32px;
+    height: auto;
+}
+.feature-item-main h2 {
+    margin-left: 24px;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 42px;
+    font-family: Roboto;
+    color: darkslategray
+}
+.feature-item-main p {
+    font-size: 18px;
+    flex-direction: column;
+    color: gray;
+    font-family: Roboto;
+}
+.feature-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.side-item-img {
+    margin: 24px;
+    width: 35%;
+    height: auto;
+}
+.feature-item-orientation {
+width: 40%;
+  padding-left: 24px;
+  display: flex;
+}
+
+.side-item h2, 
+.side-item p, 
+.side-item a {
+margin-left: 24px;
+margin-top: 32px;
+margin-bottom: 32px;
+font-size: 32px;
+font-family: Roboto;
+color: darkslategray;
+  justify-content: center;   
+}
